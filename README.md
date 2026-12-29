@@ -10,6 +10,7 @@ index.html            página única (Hero, Quem somos, Nossos clientes, Serviç
 assets/css/style.css  estilos (cores, fontes, responsivo)
 assets/js/main.js     menu mobile, faixa animada, animações de entrada
 assets/img/           imagens otimizadas (.webp) vindas do protótipo do Canva
+assets/fonts/         fontes Montserrat e Poppins hospedadas no próprio site
 vercel.json           configuração de cache e segurança na Vercel
 ```
 
@@ -34,5 +35,5 @@ Como o DNS do domínio já está na Vercel, não é preciso mexer em DNS.
 
 ## Pendências
 
-- Definir o link do botão "Vamos conversar" (está sem link; ver `TODO` no `index.html`).
-- Seções "Métricas" e "Planos" do menu do protótipo ainda não têm conteúdo.
+- Seções "Métricas" e "Planos" ainda não têm conteúdo (planos sem valores, por decisão dos sócios).
+- Cases por cliente, depoimentos, política de privacidade, GA4 e Meta Pixel (fase 2).
