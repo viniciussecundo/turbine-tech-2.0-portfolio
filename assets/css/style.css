@@ -229,7 +229,7 @@ h1, h2, h3 { margin: 0; line-height: 1.15; }
 .about-highlight strong { color: #fff; font-weight: 600; }
 
 /* ---------- Clientes ---------- */
-.client-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }
+.client-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; max-width: 960px; margin-inline: auto; }
 .client-card {
   position: relative; border-radius: var(--radius); overflow: hidden;
   aspect-ratio: 272 / 420; background: var(--bg-soft);
@@ -297,7 +297,7 @@ h1, h2, h3 { margin: 0; line-height: 1.15; }
 @media (max-width: 1080px) {
   .main-nav { gap: 1.5rem; }
   .nav-cta { margin-left: .5rem; }
-  .client-grid { grid-template-columns: repeat(2, 1fr); }
+  .client-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
 @media (max-width: 860px) {
@@ -378,4 +378,8 @@ h1, h2, h3 { margin: 0; line-height: 1.15; }
 @media (max-width: 520px) {
   .hero-actions .btn, .contact-actions .btn { flex: 1 1 100%; }
   .whatsapp-float { right: 1rem; bottom: 1rem; width: 54px; height: 54px; }
+}
+@media (max-width: 860px) {
+  .client-grid { grid-template-columns: 1fr; max-width: 420px; }
+  .client-card { aspect-ratio: 4 / 5; }
 }
